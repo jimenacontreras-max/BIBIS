@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bibis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div id="stars"></div>
+    <!-- ================= HERO ================= -->
+    <section id="hero">
+
+        <div class="hero-content">
+            <p class="little-text">Para mi otra mitad:</p>
+
+            <h1>Feliz cumpleaños 19 Bibis</h1>
+
+            <p id="typing"></p>
+
+            <button id="startButton">
+               comenzar
+            </button>
+
+        </div>
+
+    </section>
+
+    <section id="music">
+
+        <h2>Mi "sueño violeta" picale al play porque...</h2>
+        <p>
+            "si despierto no quiero volver, prefiero quedarme donde estes"
+        </p>
+           <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2cO0lneB0Om4YvXIc6ppY6?utm_source=generator&si=9351255a75c74897" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </section>
+
+    <!-- ================= HISTORIA ================= -->
+
+    <section id="timeline">
+
+        <h2>Gracias por dejarme verte crecer</h2>
+
+        <div class="timeline-container">
+            <div class="memory left">
+                <img src="ima1.png">
+                <div class="memory-text">
+                    <h3>Desde...</h3>
+                    <p>
+                        que eras una niña berrinchuda que se enojaba por todo, pero que siempre estuvo en cada juego y locura que se nos ocurría.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="memory right">
+
+                <img src="ima2.png">
+
+                <div class="memory-text">
+                    <h3>Hasta</h3>
+                    <p>
+                        verte cumplir tus sueños, ver a la próxima maeta de la casa, como tus esfuerzos se vuleven una realidad y la maravillosa persona en la que te has covertido.
+                    </p>
+                </div>
+            </div>
+
+            <div class="memory left">
+                <img src="ima3.png">
+
+                <div class="memory-text">
+                    <h3>No imagino</h3>
+                    <p>
+                        una vida sin ti, sin mi otra mitad, sin esa pequeña niña que aunque se burla de mi, siempre se preocupa de que mi corazón este bien. ¿Qué sería de mi sin ti?
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CARTAS ================= -->
+
+    <section id="letters">
+
+        <h2>Y aunque estamos lejos, yo siempre pienso en ti cuando</h2>
+
+        <div class="letters-container">
+
+            <div class="envelope" data-letter="1">
+                <i class="fa-solid fa-envelope"></i>
+
+                <span>Escucho a Camilo Séptimo <br> 
+                    </span>
+
+            </div>
+
+            <div class="envelope" data-letter="2">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Veo un video de los polinesios</span>
+            </div>
+
+            <div class="envelope" data-letter="3">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Escucho "HASTA DESTROZAR TODO TU HONOR"</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= deseo ================= -->
+<section id="wish">
+
+    <div class="wish-content">
+
+        <p class="little-text">
+           Y como no hay cumpleaños sin pastel...
+        </p>
+
+        <h2>
+            Este año te dare la oportunidad de pedir un deseo por mi, así que tendrás dos
+        </h2>
+
+        <p class="wish-text">
+<br>
+primero debes pedir un deseo a mi mini pastel virtual que me tarde 5 horas en hacer
+            
+            <br>
+            Recuerda, no le puedes decir a nadie porque no se va a cumplir,
+            <br><br>
+
+            Cierra los ojos por un momento, pide tu deseo y luego dale click al pastel para que se cumpla.
+
+        </p>
+
+        <div id="cake">
+            🎂
+        </div>
+
+        <button
+            id="wishButton"
+            class="hidden">
+
+            ✨ Ya pedí mi deseo
+
+        </button>
+
+    </div>
+
+</section>
+
+    <!-- Carta Final -->
+
+    <section id="final-letter">
+
+        <div class="letter">
+
+            <h2>
+                Son las 11:59
+            </h2>
+
+            <p id="typewriterLetter"></p>
+
+        </div>
+
+    </section>
+
+    <!-- Confeti -->
+
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
